@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280">
+  <defs>
+    <style>
+      .logo-text-only {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 300;
+        font-size: 148px;
+        fill: #1a1a1a;
+        letter-spacing: -2px;
+      }
+      .logo-text-fans {
+        font-family: 'Dancing Script', 'Brush Script MT', cursive;
+        font-size: 175px;
+        fill: #00adef;
+      }
+    </style>
+  </defs>
+
+  <!-- Circle outline -->
+  <circle cx="72" cy="138" r="62" fill="none" stroke="#1a1a1a" stroke-width="7"/>
+
+  <!-- Lock body (rounded rectangle) -->
+  <rect x="50" y="140" width="44" height="36" rx="6" ry="6" fill="#00adef"/>
+
+  <!-- Lock shackle (arc) -->
+  <path d="M58 140 L58 122 Q72 108 86 122 L86 140" fill="none" stroke="#00adef" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Keyhole circle -->
+  <circle cx="72" cy="154" r="5" fill="white"/>
+  <!-- Keyhole stem -->
+  <rect x="69.5" y="155" width="5" height="9" rx="1" fill="white"/>
+
+  <!-- "only" text -->
+  <text x="142" y="195" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="300" font-size="148" fill="#1a1a1a" letter-spacing="-2">only</text>
+
+  <!-- "Fansons" script text -->
+  <text x="430" y="208" font-family="'Brush Script MT', 'Dancing Script', cursive" font-size="185" fill="#00adef">Fansons</text>
+</svg>
